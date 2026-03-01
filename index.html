@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Solver</title>
+    <script src="sudoku.js"></script>
+    <script src="analytics.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sudoku Solver</h1>
+        <button id="mode-toggle" class="mode-toggle" aria-label="Toggle dark/light mode"></button>
+    </header>
+
+
+    <main>
+        <div class="main-layout">
+            <div class="container">
+                <div id="sudoku-board" class="sudoku-grid">
+                    <!-- 9x9 grid cells will be generated here -->
+                </div>
+                <div class="controls">
+                    <button id="solve-btn" class="btn">Solve</button>
+                    <button id="clear-btn" class="btn">Clear Board</button>
+                </div>
+            </div>
+            <div class="rules-card">
+                <h2>How to Use</h2>
+                <ul class="features">
+                    <li>Fill the grid with numbers 1-9. Empty cells can be left blank.</li>
+                    <li>Use the up/down arrow keys to change numbers in each cell quickly.</li>
+                    <li>Click "Solve" to automatically solve the puzzle.</li>
+                    <li>Click "Clear Board" to reset the grid.</li>
+                    <li>Toggle between dark and light mode using the button above.</li>
+                </ul>
+                <h2>Sudoku Rules</h2>
+                <ul class="rules">
+                    <li>Each row must contain the numbers 1-9 without repetition.</li>
+                    <li>Each column must contain the numbers 1-9 without repetition.</li>
+                    <li>Each 3x3 block must contain the numbers 1-9 without repetition.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+
+    <footer id="footer">
+        <p>&copy; <span id="year"></span> Sudoku Solver. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.sudokuInit) window.sudokuInit();
+            if (window.analyticsInit) window.analyticsInit();
+        });
+    </script>
+</body>
+</html>
